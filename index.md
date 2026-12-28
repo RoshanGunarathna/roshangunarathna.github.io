@@ -1,5 +1,5 @@
 ---
-title: "Robot War: Merge Defense"
+title: "Robot War: Merge & Shoot"
 ---
 
 Build a squad, merge your soldiers and stop the robots.
